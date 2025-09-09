@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="audio.css">
+     <link
+    rel="stylesheet"
+    type="text/css"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <script src="audio.js" defer></script>
+</head>
+<body>
+    <!--The MUSIFY header-->
+    <div class="music-card">
+        <header> 
+            <i class="fa-solid fa-music fa-lg"></i>
+            <h1>MUSIFY</h1>
+        </header>
+        <main>
+            <!-- Question 1 - then it will hide once answered -->
+             <div class="music-container" id="question1container">
+               <h2>Hello there! Do you like music?</h2>
+               <div id="Question1">
+                    <button onclick="" id="yesMusic" class="btns" >Yes</button>
+                    <button onclick="" id="noMusic" class="btns" >No</button>
+               </div> 
+             </div>
+             <!-- Question 2 -->
+             <div class="music-container" id="question2container">
+               <h2>What are your vibes?</h2>
+               <div id="Question2">
+                    <button onclick="" id="kpop" class="btns">KPOP Jam</button>
+                    <button onclick="" id="chill" class="btns" >Chill Vibes</button>
+                    <button onclick="" id="League" class="btns" >Ready to LOL</button>
+               </div> 
+             </div>
+             <!-- The song library-->
+            <div id="hidden-one">
+                <div class="music-container">
+                    <!-- the return button goes back to song library -->
+                    <button class="play" onclick ="" id="returnBtn" class="btns"><i class="fa-solid fa-rotate-left fa-xl"></i></button>
+                    <!-- my music -->
+                    <img src="images/Golden - Huntrix.jpg" alt="music-img" class="song-img" id="songimg" onlick="">
+                    <h2 id="title">Golden - Huntrix</h2>
+                    <audio id="music" src="audio/Golden - Huntrix.mp3"></audio>
+                <input type="range" id="songrange" value="0" >
+                </div>
+                <!--Play and Pause-->
+                <div class="navigation">
+                    <button class="play" on click="" id="playpause" ><i class="fa-solid fa-play fa-2xl" id="playPauseIcon"></i></button>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+</body>
+</html>

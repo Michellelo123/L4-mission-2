@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&family=Lexend+Peta:wght@100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Pacifico&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Nunito', sans-serif;
+    
+}
+
+
+html { 
+    width: 100vw;
+    height: 100vh;
+    
+}
+
+body{
+    display: flex;
+    justify-content: center; 
+    text-align: center;
+    align-items: center;
+    background-color: #acd3daff;
+    transition: background-color 2s ease;
+    margin: 100px auto;
+}
+
+h1{
+    margin: 5px;
+}
+/* This is the heading  */
+.music-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/*question 2  */
+#question2container{
+    display:none;
+}
+
+/* my song library */
+#hidden-one{
+    display:none;
+}
+
+.music-card{
+    border: 2px black solid;
+    border-radius: 20px;
+    box-shadow: 5px 5px 5px black;
+    padding: 50px 70px; 
+    background-image: linear-gradient(to top, #a770ef, #cf8bf3, #fdb99b);
+    
+}
+
+.song-img{
+    width: 300px;
+    height: 300px;
+    margin: 30px;
+    object-fit: cover;
+    overflow: hidden;
+    border-radius: 50%;
+    border: white 3px solid;
+    box-shadow: 0 0 15px 5px #f6f5f7; 
+    /* 00 is horizontal and vertical axis, 15 blur radius, 5px is how spread out */
+    animation: spin 11s linear infinite;
+    animation-play-state: paused; 
+}
+
+#slideimg:hover{
+    cursor: pointer;
+}
+/* return btn styling */
+
+#returnBtn{
+    color:#514255;
+    background: none;
+    border:none;
+    transition: all 0.3s ease;
+}
+
+#returnBtn:hover{
+    cursor:pointer;
+    color: white;
+}
+
+/* these buttons user selection */
+.btns{
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: none;
+    font-size: 1em;
+    margin: 20px;
+    transition: all 0.25s ease;
+    box-shadow: 0 0 7px 5px #c9bfca;
+}
+
+.btns:hover{
+   opacity: 0.6;
+   cursor: pointer;
+}
+/* PlayBtn styling  */
+.navigation button{
+    width: 60px;
+    height: 60px;
+    border: none;
+    border-radius: 50%;
+    background-color: white;
+    box-shadow: 0 0 7px 5px #c9bfca;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.navigation button:hover{
+    transform: scale(1.1);
+    color: rgb(38,39,39);
+    box-shadow: 0 0 7px 5px rgb(38,39,39);
+}
+
+/* Progress bar styling  */
+#songrange{
+    align-items: center;
+    -webkit-appearance: none;
+    -moz-appearance: none;    
+    appearance: none; 
+    width: 100%;
+    cursor: pointer;
+    border: none;
+    height: 4px;
+    margin: 30px;
+}
+
+#songrange::-webkit-slider-thumb{
+    -webkit-appearance:none;
+    appearance: none; 
+    background-color:#cdc9ce;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border:  7px solid white;
+}
+
+
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
